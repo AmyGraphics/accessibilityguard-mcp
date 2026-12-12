@@ -31,7 +31,6 @@ Automated screening is not legal certification of WCAG conformance. Confirm comp
 
 Gumroad: https://amygraphics.gumroad.com/l/mcp-pro — $7.99 single or $14.99 all-access.
 
-Solana USDC:
 
 ```text
 8sDLX3okSV974wdjdeKhN9uWLZDr45DeGCJ28zgTLEdJ
